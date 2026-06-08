@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "6a204f3224c658ce8ca9f2af"
+  },
+  "id": 1,
+  "userId": {
+    "$oid": "6a1f55dfe599b2b0e52d5dc8"
+  },
+  "postId": {
+    "$oid": "6a1f7227e599b2b0e52d5dcb"
+  },
+  "comment": "My first commenty",
+  "createdAt": {
+    "$date": "2026-06-03T15:58:42.547Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T15:58:42.547Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a20514024c658ce8ca9f2b2"
+  },
+  "id": 2,
+  "userId": {
+    "$oid": "6a1f5817e599b2b0e52d5dc9"
+  },
+  "postId": {
+    "$oid": "6a204ff724c658ce8ca9f2b0"
+  },
+  "commenr": "My second comment",
+  "createdAt": {
+    "$date": "2026-06-03T16:07:28.515Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T16:07:28.515Z"
+  }
+}]

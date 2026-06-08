@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "6a1f7227e599b2b0e52d5dcb"
+  },
+  "id": 1,
+  "title": "My First Post",
+  "description": "Big dubbs in the Chat",
+  "image": "https://robohash.org/post1",
+  "likes": 1,
+  "userId": {
+    "$oid": "6a1f55dfe599b2b0e52d5dc8"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T00:15:34.985Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T00:15:34.985Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a204ff724c658ce8ca9f2b0"
+  },
+  "id": 2,
+  "title": "What did i miss",
+  "description": "Make them remember",
+  "image": "https://robohash.org/post2",
+  "likes": 200,
+  "UserId": {
+    "$oid": "6a1f5817e599b2b0e52d5dc9"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T16:01:59.897Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T16:01:59.897Z"
+  }
+}]

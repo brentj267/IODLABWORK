@@ -1,0 +1,12 @@
+SHOW DATABASES;
+CREATE DATABASE 	blogger_app;
+SHOW DATABASES;
+USE blogger_app;
+CREATE TABLE  Users ( id INT PRIMARY KEY, firstName VARCHAR(50), lastName VARCHAR(50),email VARCHAR(100), password VARCHAR(255), createdAT DATETIME, updatedAT DATETIME);
+CREATE TABLE Posts (id INT PRIMARY KEY, title VARCHAR(100), description TEXT, image VARCHAR(255), likes INT, userId INT, createdAT DATETIME, updatedAT DATETIME);
+DROP TABLE Users;
+DROP TABLE Posts;
+CREATE TABLE  Users ( id INT PRIMARY KEY, firstName VARCHAR(50), lastName VARCHAR(50),email VARCHAR(100), password VARCHAR(255), createdAt DATETIME, updatedAt DATETIME);
+CREATE TABLE Posts (id INT PRIMARY KEY, title VARCHAR(100), description TEXT, image VARCHAR(255), likes INT, userId INT, createdAt DATETIME, updatedAt DATETIME, FOREIGN KEY (userId) REFERENCES Users(id));
+CREATE TABLE Comments (id INT PRIMARY KEY, userId INT, postId INT, comment TEXT,  createdAt DATETIME, updatedAt DATETIME, FOREIGN KEY (userId) REFERENCES  	Users(id), FOREIGN KEY (postId) REFERENCES Posts(id));
+SHOW TABLES;

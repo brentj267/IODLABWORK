@@ -1,0 +1,31 @@
+[{
+  "_id": {
+    "$oid": "6a1f55dfe599b2b0e52d5dc8"
+  },
+  "id": 1,
+  "firstName": "Brent",
+  "lastName": "Brown",
+  "emailId": "brentj@gmail.com",
+  "password": "CHevyHeavy",
+  "createdAt": {
+    "$date": "2026-06-02T22:14:55.547Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T22:14:55.547Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1f5817e599b2b0e52d5dc9"
+  },
+  "id": 2,
+  "firstName": "Jason",
+  "lastName": "Blackwell",
+  "emailId": "JJ123@gmail.com",
+  "createdAt": {
+    "$date": "2026-06-02T22:24:23.870Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T22:24:23.870Z"
+  }
+}]

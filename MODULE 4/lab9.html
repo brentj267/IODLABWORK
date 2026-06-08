@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>echarts</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.1/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div id= "main" style="width:900px; height:600px;"></div>
+    <script type="text/javascript">
+        let options = {
+            title: {text: 'Fake storer Categories' },
+            xAxis: {
+                data: ['Category','Category 2', 'Category 3', 'Category 4']
+            },
+            yAxis: {},
+            series: [{
+                name: '# products',
+                type: 'bar',
+                data: [0,1,5,2]
+            }]
+        };
+        let myChart = echarts.init(document.getElementById('main'));
+        fetch('https://fakestoreapi.com/products')
+        .then((response) => response.json())
+        .then((json) =>{
+            console.log(json);
+            updateChartOptions(json);
+        })
+        .then(() => {
+            myChart.setOption(options);
+        });
+        function updateChartOptions(products) {
+            let categories = new Map();
+            products.forEach(product => {
+                let existingCatCount = categories.get(product.category);
+                if (existingCatCount > 0){
+                    categories.set(product.category, ++existingCatCount);
+                } else {
+                    categories.set(product.category, 1);
+                }
+            });
+            options.xAxis.data = [...categories.keys()];
+            options.series[0].data = [...categories.values()];
+        }
+    </script>
+    
+</body>
+</html>

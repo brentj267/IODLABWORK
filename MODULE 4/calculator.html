@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="//cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    
+</head>
+<body>
+<div class="d-flex p-2" style = "font-size: 50px ; border-bottom: 3px solid black">Calulator</div>
+<div class="input-group mb-3"  >
+    <input id="num1" type="number" class = "form-control" style="height: 50px; margin-top: 10px;font-size: 20px;">
+    <input id="num2" type="number" class = "form-control" style="height: 50PX; margin-top: 10PX;font-size: 20px;">
+  <button onclick="calculateAdd()" style="height: 50px; margin-top: 10px;font-size: 20px;">add</button>
+  <button onclick="calculateMultiply()" style="height: 50px; margin-top: 10px;font-size: 20px;">multiply </button>
+  <button onclick="calculateDivide()" style="height: 50px; margin-top: 10px;font-size: 20px;">Divide</button>
+  <button onclick="calculateSubtract()" style="height: 50px; margin-top: 10px;font-size: 20px;">Subtract</button>
+
+<script>
+function addExact(x, y) {
+    return x + y;
+}
+function multiplyExact(x,y) {
+    return x*y
+}
+function calculateAdd(){
+    let x = Number(document.getElementById("num1").value);
+    let y = Number(document.getElementById("num2").value);
+    let result = addExact(x,y);
+    alert(result);
+}
+function divideExact(x,y){
+    return x / y;
+}
+function subtractExact(x,y){
+    return x - y;
+}
+function calculateMultiply(){
+    let x = Number(document.getElementById("num1").value);
+    let y = Number(document.getElementById("num2").value);
+    let result = multiplyExact(x,y)
+    alert(result);
+}
+function calculateDivide(){
+    let x = Number(document.getElementById("num1").value);
+    let y = Number(document.getElementById("num2").value);
+    let result = divideExact(x,y);
+    alert  (result);
+}
+function calculateSubtract(){
+    let x = Number(document.getElementById("num1").value);
+    let y = Number(document.getElementById("num2").value);
+    let result = subtractExact(x,y);
+    alert (result);
+}
+</script>
+
+
+
+</body>
+</html>

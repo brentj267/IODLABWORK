@@ -1,0 +1,139 @@
+/* I. Selectors */
+/* Put styles for questions 1.1, 1.2, 1.3 and 1.4 here */
+article {
+margin: 20px, 0;
+padding: 20px;
+border: 1px solid black;
+}
+.style-me1 {
+color: red;
+}
+#style-me2 {
+color: blue;
+}
+.style-me1#style-me2{
+    color:purple;
+}
+
+/* Put styles for questions 2.1 and 2.2 here */
+.my-descendants-are-styled p {
+    background-color:red;
+}
+.my-children-are-styled > p {
+    background-color: lightgreen;
+}
+
+/* II. Box model and common properties */
+/* Put styles for questions 1-8 here */
+.box {
+    background-color: rgb(202, 55, 55);
+
+    margin: 20px;
+    margin: 2em 7;
+    margin: 10px 5px 20px 5px;
+
+    padding:85px;
+    padding:10px 10px;
+    padding:40px 40px 40px 40px;
+
+    height:5px;
+    height:30rem;
+    height:30vh;
+
+    width:400px;
+    width:10vw;
+    width:35rem;
+/* 
+    height:10% !important;
+    width:20% !important; */
+    border: 15px solid rgb(27, 21, 21);
+    box-sizing:border-box;
+    /* box-sizing:content-box */
+     overflow: visible;
+     overflow:hidden;
+     overflow:scroll;
+     outline: 20px dashed yellow;
+     border-radius: 20px;
+     border-radius:1em;
+     border-radius: 1rem;
+     border-radius: 50%;
+     padding:80px 80px 80px 80px;
+     background-image: url("img1.png");
+     background-size: cover;
+     background-repeat:no-repeat;
+     background-position:center
+}
+/* III. Positioning */
+/* Put styles for questions 1-3 here */
+.position-absolute{
+    position: absolute;
+    top:0px;
+    background-color: brown;
+    left:60px;
+    right:45px
+}
+.position-relative{
+    position: relative;
+    background-color: blue;
+}
+.position-sticky{
+    position: sticky;
+    background-color: blueviolet;
+    top:200px
+}
+
+/* IV. Styling text */
+/* Put styles for questions 1-10 here */
+.text-style{
+    color:rgb(156, 167, 8);
+    font-size: medium;
+    line-height: 30px;
+    font-weight: 400px;
+    font-family: "Playwrite CU Guides", cursive;
+    text-align: left;
+ 
+}
+
+/* V. Styling links */
+/* Put styles for questions 1-3 here */
+a:link{
+    color: red;
+    font-size: 40px;
+    font-weight: 400px;
+    text-decoration: dashed;
+}
+a:hover{
+    color:blue;
+    text-decoration: underline
+}
+a:active{
+    color:black;
+    text-decoration:dotted
+}
+a:hover{
+    color:rgb(109, 7, 7);
+    text-decoration: solid
+}
+a:visited{
+    color:rgb(46, 4, 85);
+    /* font-style:italic */
+}
+/* VI. calc() */
+/* Put styles for questions 1-3 here */
+.calc-style{
+    width:100vw;
+    background-color: blue;
+    width: calc(100vw - 100px)
+}
+
+.fixed-width-col{
+    width: 350px;
+    display: inline-block;
+}
+.fluid-col{
+    display: inline-block;
+    width: calc(350px - 350px);
+    width: calc(233px + 698px);
+}
+
+
